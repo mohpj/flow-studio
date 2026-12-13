@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>Flow Studio</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; width: 260px; margin: 0; padding: 12px; background: #0f2e2d; color: #eef7f6; }
+    h1 { font-size: 14px; margin: 0 0 10px; }
+    .row { display: flex; align-items: center; gap: 6px; font-size: 12px; margin: 6px 0; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #888; flex: none; }
+    .dot.on { background: #35d07f; }
+    .dot.off { background: #e5534b; }
+    label { font-size: 12px; display: block; margin-top: 10px; }
+    input { width: 90px; padding: 4px 6px; border-radius: 6px; border: 1px solid #2b5452; background: #123a39; color: #eef7f6; }
+    button { margin-top: 10px; padding: 6px 10px; border: 0; border-radius: 8px; background: #0e7c7b; color: #fff; cursor: pointer; font-family: inherit; font-size: 12px; }
+    button.secondary { background: #2b5452; }
+    .hint { font-size: 11px; color: #b9d4d2; margin-top: 8px; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <h1>Flow Studio — پل MCP</h1>
+  <div class="row"><span class="dot" id="bridgeDot"></span><span id="bridgeText">وضعیت بریج: …</span></div>
+  <div class="row"><span class="dot" id="tabDot"></span><span id="tabText">تب گوگل فلو: …</span></div>
+
+  <label for="port">پورت بریج (پیش‌فرض ۹۳۳۱):</label>
+  <input id="port" type="number" min="1024" max="65535">
+  <button id="savePort" class="secondary">ذخیره پورت</button>
+  <br>
+  <button id="openFlow">باز کردن گوگل فلو</button>
+  <div class="hint">بریج باید روی همین رایانه در حال اجرا باشد (سرور MCP فلو استودیو). اگر چراغ بریج قرمز است، اول ایجنت را در Antigravity اجرا کنید.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
