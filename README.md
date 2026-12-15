@@ -70,4 +70,4 @@ Each project gets its own folder under `projects\<project-name>\` with its scene
 
 ## License
 
-No license has been chosen yet. All rights reserved by the author unless a license file is added.
+MIT — see [LICENSE](LICENSE).
